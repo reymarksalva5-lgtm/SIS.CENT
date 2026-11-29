@@ -1,0 +1,33 @@
+body{
+    display: grid;
+    place-items: center;
+}
+#login-button{
+   background-color:  #267744;
+}
+
+.login-card{
+    width: min(100%, 480px);
+}
+
+.login-card form{
+    display: grid;
+    gap: 8px;
+}
+
+.login-card form label{
+    margin-bottom: 0;
+}
+
+.login-card button{
+    margin-top: 12px;
+}
+
+#login-status{
+    min-height: 1.4em;
+    margin: 4px 0 0;
+}
+
+.login-links{
+    text-align: center;
+}

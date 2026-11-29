@@ -1,0 +1,42 @@
+body{
+    display: grid;
+    place-items: center;
+}
+
+.landing-page{
+    width: min(100%, 560px);
+    text-align: center;
+}
+
+.brand-name{
+    color: #267744;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.landing-page h1{
+    margin-bottom: 8px;
+}
+
+.portal-options{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.portal-options button{
+    min-height: 52px;
+}
+
+.landing-page a{
+    color: #267744;
+}
+
+@media (max-width: 480px){
+    .portal-options{
+        grid-template-columns: 1fr;
+    }
+}
